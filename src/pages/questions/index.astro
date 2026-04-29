@@ -1,0 +1,16 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Navbar from "../../components/common/Navbar.astro";
+import Container from "../../components/common/Container.astro";
+import QuestionCard from "../../components/question/QuestionCard.astro";
+---
+
+<BaseLayout title="Questions">
+  <Navbar />
+  <Container>
+    <section class="space-y-4 py-8">
+      <h1 class="text-2xl font-bold">Questions</h1>
+      <QuestionCard title="What is event delegation?" excerpt="Explain with an example." />
+    </section>
+  </Container>
+</BaseLayout>

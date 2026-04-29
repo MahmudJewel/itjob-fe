@@ -1,0 +1,13 @@
+---
+interface Props {
+  difficulty?: string;
+  marks?: number;
+}
+
+const { difficulty = "Medium", marks = 1 } = Astro.props;
+---
+
+<div class="flex gap-3 text-xs text-slate-500">
+  <span>{difficulty}</span>
+  <span>{marks} mark(s)</span>
+</div>

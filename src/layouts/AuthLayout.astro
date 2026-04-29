@@ -1,0 +1,12 @@
+---
+import BaseLayout from "./BaseLayout.astro";
+import Container from "../components/common/Container.astro";
+---
+
+<BaseLayout title="Auth">
+  <Container>
+    <main class="mx-auto mt-16 max-w-md rounded-lg border bg-white p-6 shadow-sm">
+      <slot />
+    </main>
+  </Container>
+</BaseLayout>

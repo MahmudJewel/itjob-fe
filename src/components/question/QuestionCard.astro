@@ -1,0 +1,13 @@
+---
+interface Props {
+  title: string;
+  excerpt?: string;
+}
+
+const { title, excerpt = "" } = Astro.props;
+---
+
+<article class="rounded-lg border bg-white p-4 shadow-sm">
+  <h3 class="font-semibold">{title}</h3>
+  {excerpt ? <p class="mt-2 text-sm text-slate-600">{excerpt}</p> : null}
+</article>
