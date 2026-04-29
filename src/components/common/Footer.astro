@@ -2,8 +2,48 @@
 import Container from "./Container.astro";
 ---
 
-<footer class="mt-16 border-t bg-white py-6">
+<footer class="mt-auto border-t border-slate-800 bg-slate-900 text-slate-300">
   <Container>
-    <p class="text-sm text-slate-500">Built with Astro + React + Tailwind</p>
+    <div class="grid grid-cols-1 gap-10 py-12 sm:grid-cols-2 lg:grid-cols-4">
+      <section>
+        <h2 class="text-xl font-bold text-white">ITJobBD</h2>
+        <p class="mt-3 text-sm leading-6 text-slate-400">
+          A Bangladeshi education platform for IT learners, job seekers, and exam preparation.
+        </p>
+      </section>
+
+      <nav aria-label="Learning links">
+        <h3 class="text-sm font-semibold uppercase tracking-wide text-slate-200">Learning</h3>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li><a href="/questions" class="transition hover:text-white">MCQ Practice</a></li>
+          <li><a href="/questions" class="transition hover:text-white">Question Bank</a></li>
+          <li><a href="/categories/1" class="transition hover:text-white">Categories</a></li>
+          <li><a href="/dashboard" class="transition hover:text-white">Exams</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Company links">
+        <h3 class="text-sm font-semibold uppercase tracking-wide text-slate-200">Company</h3>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li><a href="/about" class="transition hover:text-white">About</a></li>
+          <li><a href="/contact" class="transition hover:text-white">Contact</a></li>
+          <li><a href="/privacy" class="transition hover:text-white">Privacy Policy</a></li>
+          <li><a href="/terms" class="transition hover:text-white">Terms</a></li>
+        </ul>
+      </nav>
+
+      <nav aria-label="Social links">
+        <h3 class="text-sm font-semibold uppercase tracking-wide text-slate-200">Follow Us</h3>
+        <ul class="mt-4 space-y-3 text-sm">
+          <li><a href="https://www.facebook.com" class="transition hover:text-white">Facebook</a></li>
+          <li><a href="https://www.youtube.com" class="transition hover:text-white">YouTube</a></li>
+          <li><a href="https://github.com" class="transition hover:text-white">GitHub</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="border-t border-slate-800 py-4 text-center text-sm text-slate-400">
+      &copy; 2026 ITJobBD. All rights reserved.
+    </div>
   </Container>
 </footer>
